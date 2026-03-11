@@ -1,0 +1,38 @@
+body{
+font-family: Arial;
+background:hsla(0, 0%, 96%, 0.103);
+text-align:center;
+}
+
+#notesContainer{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.note{
+background:rgb(255, 0, 0);
+padding:15px;
+margin:10px;
+width:200px;
+height:150px;
+position:relative;
+}
+
+textarea{
+width:100%;
+height:100%;
+border:none;
+background:transparent;
+resize:none;
+outline:none;
+}
+
+.delete{
+position:absolute;
+top:5px;
+right:5px;
+cursor:pointer;
+color:rgb(21, 0, 255);
+font-weight:bold;
+}
